@@ -23,6 +23,19 @@
 | Google Antigravity Desktop | Edit drafts and shot lists in the desktop app's MCP Apps side panel. | [Repository &amp; install](https://github.com/chenzhao1221/draft-canvas-antigravity#安装) · [v0.1.20 release](https://github.com/chenzhao1221/draft-canvas-antigravity/releases/tag/v0.1.20) |
 | Kiro Crew / DeepSeek Harness Desktop | Edit drafts in the panel and compare versions. The Kiroween 2026 release contains both builds. | [Repository](https://github.com/chenzhao1221/draft-canvas-kiro-crew) · [Kiroween 2026 release](https://github.com/chenzhao1221/draft-canvas-kiro-crew/releases/tag/kiroween-2026) |
 
+## Packages in this repository · 本仓内子版本
+
+除 Kiro Crew 外，其余三个版本的完整源码已合并到本仓的 `packages/` 目录，可在对应子目录查看说明与安装步骤：
+
+| Directory | Platform / Description | Install & docs |
+| --- | --- | --- |
+| `packages/dsh` | DSH / DeepSeek Harness Desktop — 编辑草稿并对比版本，DSH 插件市场分发 | [Directory](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/dsh) · [README](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/dsh#readme) |
+| `packages/workbuddy` | WorkBuddy / CodeBuddy Code — 在对话卡片内编辑草稿与分镜表 | [Directory](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/workbuddy) · [README](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/workbuddy#readme) |
+| `packages/antigravity` | Google Antigravity Desktop — 在桌面端 MCP Apps 侧栏编辑草稿与分镜表 | [Directory](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/antigravity) · [README](https://github.com/chenzhao1221/draft-canvas/tree/main/packages/antigravity#readme) |
+
+- Kiro Crew 独立版仍维护在 https://github.com/chenzhao1221/draft-canvas-kiro-crew （未合并进本仓）。
+- DSH 插件市场分发仓为 https://github.com/chenzhao1221/draft-canvas-dsh （对应 [polang233/dsh-plugin-index#1320](https://github.com/polang233/dsh-plugin-index/issues/1320)）。
+
 ## How it works
 
 1. Ask the assistant for a draft. It publishes the text to Draft Canvas.

@@ -1,0 +1,17 @@
+node_modules/
+*.tsbuildinfo
+packages/*/dist/
+packages/*/*/dist/
+coverage/
+.vitest/
+test-results/
+.cache/
+*.log
+*.tgz
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+_local/
